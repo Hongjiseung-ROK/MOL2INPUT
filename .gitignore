@@ -1,0 +1,33 @@
+# 환경 설정 (.env.example 은 추적)
+.env
+
+# Gaussian 생성 파일
+*.com
+*.gjf
+*.log
+*.chk
+*.fchk
+*.out
+*.xyz
+
+# Gaussian scratch
+Gau-*.d2e
+Gau-*.int
+Gau-*.rwf
+Gau-*.skr
+Gau-*.inp
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 노트북 체크포인트
+.ipynb_checkpoints/

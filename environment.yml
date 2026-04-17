@@ -1,0 +1,12 @@
+name: mol2gauss
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - rdkit                  # RDKit (conda-forge 권장)
+  - numpy
+  - pip
+  - pip:
+      - python-dotenv>=1.0.0
+      - -e .               # 패키지 editable 설치
